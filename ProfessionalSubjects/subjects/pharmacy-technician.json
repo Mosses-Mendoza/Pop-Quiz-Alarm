@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "id": "pharmacy-technician",
+  "name": "Pharmacy Technician",
+  "version": 1,
+  "symbol": "pills",
+  "summary": "Drug classes, pharmacy math, and pharmacy law and safety.",
+  "topics": [
+    {
+      "id": "pharmacology",
+      "name": "Pharmacology"
+    },
+    {
+      "id": "pharmacy-math",
+      "name": "Pharmacy Math & Sigs"
+    },
+    {
+      "id": "law-safety",
+      "name": "Law & Safety"
+    }
+  ],
+  "questions": [
+    {
+      "topic": "pharmacology",
+      "prompt": "Lisinopril belongs to which drug class?",
+      "answer": "ACE inhibitor",
+      "wrong": [
+        "Beta blocker",
+        "Statin",
+        "Calcium channel blocker"
+      ]
+    },
+    {
+      "topic": "pharmacology",
+      "prompt": "Atorvastatin is mainly used to treat what?",
+      "answer": "High cholesterol",
+      "wrong": [
+        "High blood sugar",
+        "Pain",
+        "Bacterial infections"
+      ]
+    },
+    {
+      "topic": "pharmacology",
+      "prompt": "Metoprolol belongs to which drug class?",
+      "answer": "Beta blocker",
+      "wrong": [
+        "ACE inhibitor",
+        "Diuretic",
+        "Antihistamine"
+      ]
+    },
+    {
+      "topic": "pharmacology",
+      "prompt": "Which of these is a proton pump inhibitor?",
+      "answer": "Omeprazole",
+      "wrong": [
+        "Famotidine",
+        "Loratadine",
+        "Metformin"
+      ]
+    },
+    {
+      "topic": "pharmacology",
+      "prompt": "Metformin is mainly used to treat which condition?",
+      "answer": "Type 2 diabetes",
+      "wrong": [
+        "High blood pressure",
+        "Asthma",
+        "Depression"
+      ]
+    },
+    {
+      "topic": "pharmacology",
+      "prompt": "Warfarin is what type of medication?",
+      "answer": "Anticoagulant",
+      "wrong": [
+        "Antibiotic",
+        "Antidepressant",
+        "Antacid"
+      ]
+    },
+    {
+      "topic": "pharmacology",
+      "prompt": "What is the brand name of sertraline?",
+      "answer": "Zoloft",
+      "wrong": [
+        "Prozac",
+        "Lexapro",
+        "Paxil"
+      ]
+    },
+    {
+      "topic": "pharmacy-math",
+      "prompt": "On a prescription, what does \"bid\" mean?",
+      "answer": "Twice a day",
+      "wrong": [
+        "Once a day",
+        "Three times a day",
+        "At bedtime"
+      ]
+    },
+    {
+      "topic": "pharmacy-math",
+      "prompt": "On a prescription, what does \"po\" mean?",
+      "answer": "By mouth",
+      "wrong": [
+        "Under the tongue",
+        "Into the muscle",
+        "Into the eye"
+      ]
+    },
+    {
+      "topic": "pharmacy-math",
+      "prompt": "How many milliliters are in one teaspoon?",
+      "answer": "5 mL",
+      "wrong": [
+        "10 mL",
+        "15 mL",
+        "30 mL"
+      ]
+    },
+    {
+      "topic": "pharmacy-math",
+      "prompt": "How many milligrams are in 1 gram?",
+      "answer": "1,000",
+      "wrong": [
+        "10",
+        "100",
+        "1,000,000"
+      ]
+    },
+    {
+      "topic": "pharmacy-math",
+      "prompt": "Sig: 1 tablet three times daily for 10 days. How many tablets?",
+      "answer": "30",
+      "wrong": [
+        "10",
+        "13",
+        "20"
+      ]
+    },
+    {
+      "topic": "pharmacy-math",
+      "prompt": "About how many kilograms does a 154 lb patient weigh?",
+      "answer": "70 kg",
+      "wrong": [
+        "77 kg",
+        "154 kg",
+        "340 kg"
+      ]
+    },
+    {
+      "topic": "pharmacy-math",
+      "prompt": "How many grams of dextrose are in 500 mL of D5W?",
+      "answer": "25 g",
+      "wrong": [
+        "5 g",
+        "50 g",
+        "250 g"
+      ]
+    },
+    {
+      "topic": "law-safety",
+      "prompt": "Which DEA schedule is for drugs with no accepted medical use in the U.S.?",
+      "answer": "Schedule I",
+      "wrong": [
+        "Schedule II",
+        "Schedule IV",
+        "Schedule V"
+      ]
+    },
+    {
+      "topic": "law-safety",
+      "prompt": "Oxycodone is in which DEA schedule?",
+      "answer": "Schedule II",
+      "wrong": [
+        "Schedule I",
+        "Schedule III",
+        "Schedule V"
+      ]
+    },
+    {
+      "topic": "law-safety",
+      "prompt": "Which DEA form is used to order Schedule II drugs on paper?",
+      "answer": "DEA Form 222",
+      "wrong": [
+        "DEA Form 106",
+        "DEA Form 41",
+        "DEA Form 224"
+      ]
+    },
+    {
+      "topic": "law-safety",
+      "prompt": "Which federal law protects the privacy of patient health information?",
+      "answer": "HIPAA",
+      "wrong": [
+        "OBRA '90",
+        "The FD&C Act",
+        "The Controlled Substances Act"
+      ]
+    },
+    {
+      "topic": "law-safety",
+      "prompt": "Which USP chapter sets the standards for sterile compounding?",
+      "answer": "USP <797>",
+      "wrong": [
+        "USP <795>",
+        "USP <800>",
+        "USP <1163>"
+      ]
+    },
+    {
+      "topic": "law-safety",
+      "prompt": "Tall Man lettering, like hydrOXYzine vs. hydrALAZINE, helps prevent what?",
+      "answer": "Mix-ups between look-alike names",
+      "wrong": [
+        "Counterfeit drugs",
+        "Drug interactions",
+        "Allergic reactions"
+      ]
+    }
+  ]
+}
