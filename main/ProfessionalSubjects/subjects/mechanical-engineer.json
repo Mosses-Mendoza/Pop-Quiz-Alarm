@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "id": "mechanical-engineer",
+  "name": "Mechanical Engineer",
+  "version": 1,
+  "symbol": "gearshape.2",
+  "summary": "Thermodynamics, fluids, materials, and machine design.",
+  "topics": [
+    {
+      "id": "thermo-fluids",
+      "name": "Thermodynamics & Fluids"
+    },
+    {
+      "id": "mechanics-materials",
+      "name": "Mechanics & Materials"
+    },
+    {
+      "id": "design-manufacturing",
+      "name": "Design & Manufacturing"
+    }
+  ],
+  "questions": [
+    {
+      "topic": "thermo-fluids",
+      "prompt": "What does the first law of thermodynamics express?",
+      "answer": "Conservation of energy",
+      "wrong": [
+        "Entropy always increases",
+        "Absolute zero is unreachable",
+        "Pressure times volume is constant"
+      ]
+    },
+    {
+      "topic": "thermo-fluids",
+      "prompt": "Bernoulli's equation is a statement of the conservation of what?",
+      "answer": "Energy",
+      "wrong": [
+        "Mass",
+        "Momentum",
+        "Charge"
+      ]
+    },
+    {
+      "topic": "thermo-fluids",
+      "prompt": "In pipe flow, a Reynolds number above about 4,000 usually means what?",
+      "answer": "Turbulent flow",
+      "wrong": [
+        "Laminar flow",
+        "No flow",
+        "Supersonic flow"
+      ]
+    },
+    {
+      "topic": "thermo-fluids",
+      "prompt": "Which ideal cycle models a gasoline (spark-ignition) engine?",
+      "answer": "Otto cycle",
+      "wrong": [
+        "Diesel cycle",
+        "Rankine cycle",
+        "Brayton cycle"
+      ]
+    },
+    {
+      "topic": "thermo-fluids",
+      "prompt": "Which ideal cycle models a steam power plant?",
+      "answer": "Rankine cycle",
+      "wrong": [
+        "Otto cycle",
+        "Brayton cycle",
+        "Stirling cycle"
+      ]
+    },
+    {
+      "topic": "thermo-fluids",
+      "prompt": "What is the Carnot efficiency of an engine running between 600 K and 300 K?",
+      "answer": "50%",
+      "wrong": [
+        "25%",
+        "67%",
+        "100%"
+      ]
+    },
+    {
+      "topic": "thermo-fluids",
+      "prompt": "In a Newtonian fluid, which property relates shear stress to shear rate?",
+      "answer": "Dynamic viscosity",
+      "wrong": [
+        "Density",
+        "Surface tension",
+        "Bulk modulus"
+      ]
+    },
+    {
+      "topic": "mechanics-materials",
+      "prompt": "Mechanical stress is defined as force divided by what?",
+      "answer": "Area",
+      "wrong": [
+        "Length",
+        "Volume",
+        "Mass"
+      ]
+    },
+    {
+      "topic": "mechanics-materials",
+      "prompt": "Young's modulus relates which two quantities in the elastic region?",
+      "answer": "Stress and strain",
+      "wrong": [
+        "Force and acceleration",
+        "Pressure and volume",
+        "Torque and speed"
+      ]
+    },
+    {
+      "topic": "mechanics-materials",
+      "prompt": "What is the SI unit of stress?",
+      "answer": "Pascal",
+      "wrong": [
+        "Newton",
+        "Joule",
+        "Watt"
+      ]
+    },
+    {
+      "topic": "mechanics-materials",
+      "prompt": "Steel's Young's modulus is roughly what?",
+      "answer": "200 GPa",
+      "wrong": [
+        "2 GPa",
+        "20 GPa",
+        "2,000 GPa"
+      ]
+    },
+    {
+      "topic": "mechanics-materials",
+      "prompt": "Failure from repeated cyclic loading below the yield strength is called what?",
+      "answer": "Fatigue",
+      "wrong": [
+        "Creep",
+        "Buckling",
+        "Yielding"
+      ]
+    },
+    {
+      "topic": "mechanics-materials",
+      "prompt": "Slow, permanent deformation under constant load at high temperature is called what?",
+      "answer": "Creep",
+      "wrong": [
+        "Fatigue",
+        "Fracture",
+        "Work hardening"
+      ]
+    },
+    {
+      "topic": "mechanics-materials",
+      "prompt": "For a simply supported beam with a center point load, where is bending moment greatest?",
+      "answer": "At the center",
+      "wrong": [
+        "At the supports",
+        "At quarter span",
+        "It is the same everywhere"
+      ]
+    },
+    {
+      "topic": "design-manufacturing",
+      "prompt": "What does GD&T stand for?",
+      "answer": "Geometric Dimensioning and Tolerancing",
+      "wrong": [
+        "General Design and Testing",
+        "Graphical Drafting and Templates",
+        "Gear Design and Tooling"
+      ]
+    },
+    {
+      "topic": "design-manufacturing",
+      "prompt": "A factor of safety of 2 means a part can withstand what?",
+      "answer": "Twice the expected load",
+      "wrong": [
+        "Half the expected load",
+        "Two load cycles",
+        "Two failure modes"
+      ]
+    },
+    {
+      "topic": "design-manufacturing",
+      "prompt": "Which process forces metal through a die to make a constant cross-section?",
+      "answer": "Extrusion",
+      "wrong": [
+        "Forging",
+        "Casting",
+        "Milling"
+      ]
+    },
+    {
+      "topic": "design-manufacturing",
+      "prompt": "A 20-tooth gear drives a 60-tooth gear. How does the output turn?",
+      "answer": "3 times slower",
+      "wrong": [
+        "3 times faster",
+        "At the same speed",
+        "9 times slower"
+      ]
+    },
+    {
+      "topic": "design-manufacturing",
+      "prompt": "Which type of fit always leaves a gap between the shaft and hole?",
+      "answer": "Clearance fit",
+      "wrong": [
+        "Interference fit",
+        "Transition fit",
+        "Press fit"
+      ]
+    },
+    {
+      "topic": "design-manufacturing",
+      "prompt": "Which bearing is best for heavy combined radial and thrust loads?",
+      "answer": "Tapered roller bearing",
+      "wrong": [
+        "Needle roller bearing",
+        "Cylindrical roller bearing",
+        "Linear bearing"
+      ]
+    }
+  ]
+}

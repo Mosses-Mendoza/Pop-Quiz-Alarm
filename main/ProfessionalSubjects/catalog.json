@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "subjects": [
+    {
+      "id": "electrician",
+      "name": "Electrician",
+      "symbol": "bolt",
+      "summary": "Electrical theory, code and safety, and wiring practice.",
+      "version": 1,
+      "questionCount": 20,
+      "topics": [
+        "Electrical Theory",
+        "Code & Safety",
+        "Wiring & Installation"
+      ],
+      "path": "subjects/electrician.json",
+      "sizeBytes": 5726
+    },
+    {
+      "id": "mechanical-engineer",
+      "name": "Mechanical Engineer",
+      "symbol": "gearshape.2",
+      "summary": "Thermodynamics, fluids, materials, and machine design.",
+      "version": 1,
+      "questionCount": 20,
+      "topics": [
+        "Thermodynamics & Fluids",
+        "Mechanics & Materials",
+        "Design & Manufacturing"
+      ],
+      "path": "subjects/mechanical-engineer.json",
+      "sizeBytes": 5738
+    },
+    {
+      "id": "pharmacy-technician",
+      "name": "Pharmacy Technician",
+      "symbol": "pills",
+      "summary": "Drug classes, pharmacy math, and pharmacy law and safety.",
+      "version": 1,
+      "questionCount": 20,
+      "topics": [
+        "Pharmacology",
+        "Pharmacy Math & Sigs",
+        "Law & Safety"
+      ],
+      "path": "subjects/pharmacy-technician.json",
+      "sizeBytes": 5110
+    }
+  ]
+}
